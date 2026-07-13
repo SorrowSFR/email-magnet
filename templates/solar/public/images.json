@@ -1,0 +1,880 @@
+{
+  "brand": {
+    "name": "Solivara",
+    "industry": "Residential & commercial solar and wind energy",
+    "artDirection": "Cinematic photoreal commercial photography. Real-looking renewable-energy scenes — coastal wind turbines, solar farms, rooftop installs, engineers in hi-vis. Golden-hour and bright clean daylight. Editorial, premium, optimistic. Natural skin texture, real materials, shallow depth of field where noted."
+  },
+  "global": {
+    "colorPalette": "Deep teal-navy (#0B2A3A), ocean blues (#1E6E8C / #6FB2C9), soft cream (#F6F8F9), warm coral-amber accent (#FF6A3D) used sparingly (hi-vis vests, sunset light, small props).",
+    "lensLanguage": "Full-frame mirrorless look, 24mm–85mm primes, shallow-to-medium depth of field, crisp but natural, subtle film grain, no HDR over-processing.",
+    "people": "Diverse, modern, approachable professionals 25–55. Authentic candid expressions, never stiff stock-photo smiles. Clean branded hi-vis or smart-casual workwear.",
+    "negativePrompt": "no text, no captions, no watermark, no logos, no brand marks, no UI, no distorted or extra fingers, no extra limbs, no warped faces, no plastic CGI look, no heavy HDR, no oversaturation, no clutter, no lens flare overload",
+    "usage": "Each image's `prompt` object is a self-contained Nano Banana Pro (Gemini 3 Pro Image) JSON prompt. Generate at the listed `width`x`height`, save as `/public/images/<filename>`, then set USE_PLACEHOLDERS=false in lib/images.ts."
+  },
+  "images": [
+    {
+      "id": "home-hero",
+      "page": "home",
+      "slot": "Homepage hero background — full-bleed",
+      "alt": "Large white wind turbine on a green coastal headland above the ocean under a bright blue sky",
+      "aspectRatio": "16:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-hero.jpg",
+      "prompt": {
+        "subject": "A single large modern three-blade white wind turbine standing on a green grassy coastal headland, with two small renewable-energy engineers in hi-vis vests walking far in the mid-ground",
+        "environment": "Dramatic coastline — turquoise and deep-blue ocean meeting rugged green cliffs, a thin winding coastal road, distant smaller turbines on the horizon",
+        "composition": "Wide cinematic establishing shot, turbine positioned right-of-center following rule of thirds, generous sky for headline overlay on the upper left, strong leading lines from the coastline",
+        "camera": {
+          "lens": "24mm wide-angle",
+          "angle": "slightly low looking up at the turbine",
+          "aperture": "f/8 deep focus"
+        },
+        "lighting": "Bright clean midday daylight with soft directional sun, gentle atmospheric haze over the sea",
+        "colorPalette": "Ocean blues and teal water, fresh green grass, white turbine, soft cream sky — cohesive and calm",
+        "mood": "Hopeful, expansive, clean and powerful",
+        "style": "Cinematic editorial commercial photography, photorealistic, crisp natural detail, subtle film grain",
+        "details": "Slight motion blur on turbine blade tips suggesting rotation, realistic ocean texture, believable scale",
+        "aspectRatio": "16:9",
+        "negativePrompt": "no text, no watermark, no logos, no UI, no oversaturation, no CGI look, no birds clutter, no people in foreground"
+      }
+    },
+    {
+      "id": "home-hero-card",
+      "page": "home",
+      "slot": "Floating hero price card image",
+      "alt": "Two solar engineers in hi-vis vests and hard hats inspecting equipment beside a wind turbine",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-hero-card.jpg",
+      "prompt": {
+        "subject": "Two renewable-energy technicians in coral-orange hi-vis vests and white hard hats standing in a grassy field reviewing a tablet, a wind turbine base behind them",
+        "environment": "Open green field on a bright day, soft-focus turbine and sky behind",
+        "composition": "Vertical portrait crop, the two figures centered lower-third, clean negative space top for a price label overlay",
+        "camera": {
+          "lens": "50mm",
+          "angle": "eye level",
+          "aperture": "f/2.8 shallow depth of field"
+        },
+        "lighting": "Warm late-morning sun, soft shadows",
+        "colorPalette": "Green field, blue sky, coral hi-vis accent",
+        "mood": "Trustworthy, professional, friendly",
+        "style": "Photoreal commercial photography, natural skin texture",
+        "details": "Authentic candid posture, realistic safety gear",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands, no stiff posing"
+      }
+    },
+    {
+      "id": "home-about-tall",
+      "page": "home",
+      "slot": "Who We Are — tall left image",
+      "alt": "Two engineers in hi-vis walking through a large solar panel field with a tablet",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-about-tall.jpg",
+      "prompt": {
+        "subject": "Two diverse renewable-energy engineers in coral hi-vis vests and white hard hats walking together through rows of large blue solar panels, one holding a tablet",
+        "environment": "Expansive ground-mounted solar farm under a clear sky, perspective rows of photovoltaic panels receding into the distance",
+        "composition": "Vertical, people in lower-center, strong receding diagonal lines of panels",
+        "camera": {
+          "lens": "35mm",
+          "angle": "eye level",
+          "aperture": "f/4"
+        },
+        "lighting": "Bright clean daylight, soft natural shadows",
+        "colorPalette": "Deep blue solar panels, teal sky, coral vests",
+        "mood": "Competent, optimistic, in-motion",
+        "style": "Cinematic photoreal commercial photography",
+        "details": "Reflections in panel glass, realistic perspective, candid stride",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands, no extra people"
+      }
+    },
+    {
+      "id": "home-about-wide",
+      "page": "home",
+      "slot": "Who We Are — wide right image",
+      "alt": "Two engineers pointing at and inspecting a solar panel together",
+      "aspectRatio": "3:2",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-about-wide.jpg",
+      "prompt": {
+        "subject": "A male and female engineer in coral hi-vis vests and hard hats, one pointing up at a tilted solar panel while the other reviews a clipboard, a wind turbine softly out of focus behind",
+        "environment": "Hybrid renewable site with solar panels in front and a turbine in the soft-focus background, bright sky",
+        "composition": "Horizontal, two subjects right-of-center, gesture creates a diagonal toward the panel, airy negative space left",
+        "camera": {
+          "lens": "50mm",
+          "angle": "slightly low",
+          "aperture": "f/2.8 shallow depth of field"
+        },
+        "lighting": "Warm directional sunlight",
+        "colorPalette": "Blue panels, teal sky, coral accents",
+        "mood": "Collaborative, expert, approachable",
+        "style": "Photoreal editorial photography, natural skin texture",
+        "details": "Genuine interaction, believable gestures",
+        "aspectRatio": "3:2",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "home-solution-1",
+      "page": "home",
+      "slot": "Solutions grid — Power of Wind feature",
+      "alt": "A single wind turbine against a dramatic cloudy sky",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-solution-1.jpg",
+      "prompt": {
+        "subject": "A single tall white wind turbine seen from below against a moody, textured cloudy sky",
+        "environment": "Open countryside, dramatic clouds with breaks of soft light",
+        "composition": "Vertical, turbine slightly off-center, lots of expressive sky",
+        "camera": {
+          "lens": "35mm",
+          "angle": "low looking up",
+          "aperture": "f/8"
+        },
+        "lighting": "Diffuse overcast light with a subtle sunbreak",
+        "colorPalette": "Cool grey-blue clouds, white turbine, hints of teal",
+        "mood": "Powerful, cinematic, atmospheric",
+        "style": "Cinematic photoreal landscape photography",
+        "details": "Crisp turbine detail, soft motion on blade tips",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos, no oversaturation"
+      }
+    },
+    {
+      "id": "home-solution-2",
+      "page": "home",
+      "slot": "Solutions grid — square card",
+      "alt": "A wind turbine centered against a clear blue sky",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-solution-2.jpg",
+      "prompt": {
+        "subject": "A modern white wind turbine centered against a clean gradient blue sky with a few soft clouds",
+        "environment": "Minimal, clean, high above a green ridge",
+        "composition": "Square, turbine centered, balanced negative space",
+        "camera": {
+          "lens": "70mm",
+          "angle": "eye level",
+          "aperture": "f/9"
+        },
+        "lighting": "Bright clean daylight",
+        "colorPalette": "Clear blue sky, white turbine",
+        "mood": "Clean, calm, confident",
+        "style": "Photoreal commercial photography",
+        "details": "Sharp blades, subtle gradient sky",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "home-solution-3",
+      "page": "home",
+      "slot": "Solutions grid — square card",
+      "alt": "Several wind turbines across a landscape under scattered clouds",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-solution-3.jpg",
+      "prompt": {
+        "subject": "A cluster of white wind turbines spread across rolling green hills under scattered clouds",
+        "environment": "Onshore wind farm at mid distance, layered hills",
+        "composition": "Square, turbines distributed across the frame, horizon lower third",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/8"
+        },
+        "lighting": "Soft afternoon light, gentle haze",
+        "colorPalette": "Green hills, blue-grey sky, white turbines",
+        "mood": "Scaled, productive, serene",
+        "style": "Cinematic photoreal landscape photography",
+        "details": "Atmospheric depth, believable scale falloff",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "home-solution-hybrid",
+      "page": "home",
+      "slot": "Solutions grid — Hybrid Systems card",
+      "alt": "A wind turbine with solar panels at its base in a green field",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-solution-hybrid.jpg",
+      "prompt": {
+        "subject": "A wind turbine rising above a small array of ground-mounted solar panels in a green field, representing a hybrid energy system",
+        "environment": "Green countryside, partly cloudy sky, distant hills",
+        "composition": "Vertical, turbine upper portion, solar panels along the lower third",
+        "camera": {
+          "lens": "35mm",
+          "angle": "low",
+          "aperture": "f/7.1"
+        },
+        "lighting": "Bright daylight with soft clouds",
+        "colorPalette": "Green field, blue panels, white turbine, teal sky",
+        "mood": "Integrated, smart, future-forward",
+        "style": "Photoreal commercial photography",
+        "details": "Clear relationship between solar and wind elements",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "home-solution-store",
+      "page": "home",
+      "slot": "Solutions grid — Store Your Energy card",
+      "alt": "A wind turbine against a bright open sky with soft clouds",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-solution-store.jpg",
+      "prompt": {
+        "subject": "A sleek white wind turbine reaching into a bright open sky with soft wispy clouds",
+        "environment": "High vantage, open air, faint green land far below",
+        "composition": "Vertical, turbine entering from the side, expansive luminous sky",
+        "camera": {
+          "lens": "50mm",
+          "angle": "looking up",
+          "aperture": "f/8"
+        },
+        "lighting": "Bright backlit sky, airy and clean",
+        "colorPalette": "Pale blue and cream sky, white turbine",
+        "mood": "Light, optimistic, limitless",
+        "style": "Photoreal commercial photography",
+        "details": "Soft cloud texture, gentle highlight on blades",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "home-offshore",
+      "page": "home",
+      "slot": "Full-width offshore stats band",
+      "alt": "An offshore wind farm with many turbines rising from a calm blue sea",
+      "aspectRatio": "21:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-offshore.jpg",
+      "prompt": {
+        "subject": "An offshore wind farm — rows of white turbines emerging from a calm blue sea, one large turbine prominent in the foreground right",
+        "environment": "Open ocean, soft horizon, gentle waves, hazy sky",
+        "composition": "Ultra-wide cinematic banner, large foreground turbine on the right, smaller turbines receding to the left, clean sky band for stat overlays",
+        "camera": {
+          "lens": "28mm",
+          "angle": "low near water level",
+          "aperture": "f/9"
+        },
+        "lighting": "Soft diffused daylight, subtle cool tone, light sea mist",
+        "colorPalette": "Deep teal sea, soft blue sky, white turbines",
+        "mood": "Vast, industrial-clean, awe",
+        "style": "Cinematic photoreal seascape photography",
+        "details": "Realistic water reflections, atmospheric depth, believable repetition of turbines",
+        "aspectRatio": "21:9",
+        "negativePrompt": "no text, no watermark, no logos, no boats clutter, no oversaturation"
+      }
+    },
+    {
+      "id": "home-finance",
+      "page": "home",
+      "slot": "Stay In Control finance card image",
+      "alt": "Wind turbines standing in a green agricultural field at golden hour",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-finance.jpg",
+      "prompt": {
+        "subject": "Two or three wind turbines standing in a lush green agricultural field with crop rows",
+        "environment": "Farmland at golden hour, warm low sun, distant tree line",
+        "composition": "Horizontal, turbines across the upper two-thirds, crop rows leading in from the bottom",
+        "camera": {
+          "lens": "50mm",
+          "angle": "eye level",
+          "aperture": "f/5.6"
+        },
+        "lighting": "Warm golden-hour sunlight, long soft shadows",
+        "colorPalette": "Warm greens, golden light, soft coral sky accents",
+        "mood": "Prosperous, calm, reassuring",
+        "style": "Photoreal commercial photography",
+        "details": "Warm rim light on turbines, believable crop texture",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "home-testimonial-1",
+      "page": "home",
+      "slot": "Testimonial avatar",
+      "alt": "Portrait of a smiling homeowner",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-testimonial-1.jpg",
+      "prompt": {
+        "subject": "Friendly candid headshot of a 40-year-old woman homeowner, warm genuine smile, smart-casual clothing",
+        "environment": "Soft-focus bright home exterior background",
+        "composition": "Square, head and shoulders, centered",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2 shallow depth of field"
+        },
+        "lighting": "Soft natural window light",
+        "colorPalette": "Neutral warm tones with teal background hint",
+        "mood": "Trustworthy, happy, real",
+        "style": "Photoreal portrait photography, natural skin texture",
+        "details": "Authentic expression, catchlights in eyes",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "home-testimonial-2",
+      "page": "home",
+      "slot": "Testimonial avatar",
+      "alt": "Portrait of a smiling business owner",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-testimonial-2.jpg",
+      "prompt": {
+        "subject": "Friendly candid headshot of a 50-year-old man business owner, light beard, confident relaxed smile, collared shirt",
+        "environment": "Soft-focus modern office or warehouse background",
+        "composition": "Square, head and shoulders, centered",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2"
+        },
+        "lighting": "Soft natural light",
+        "colorPalette": "Neutral with cool background hint",
+        "mood": "Confident, credible, approachable",
+        "style": "Photoreal portrait photography, natural skin texture",
+        "details": "Authentic expression, catchlights",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "home-testimonial-3",
+      "page": "home",
+      "slot": "Testimonial avatar",
+      "alt": "Portrait of a smiling young professional",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "home-testimonial-3.jpg",
+      "prompt": {
+        "subject": "Friendly candid headshot of a 30-year-old person of color, bright genuine smile, modern casual clothing",
+        "environment": "Soft-focus sunny outdoor background",
+        "composition": "Square, head and shoulders, centered",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2"
+        },
+        "lighting": "Warm soft daylight",
+        "colorPalette": "Warm neutral with green background hint",
+        "mood": "Joyful, authentic, energetic",
+        "style": "Photoreal portrait photography, natural skin texture",
+        "details": "Authentic expression, catchlights",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "about-hero",
+      "page": "about",
+      "slot": "About hero background",
+      "alt": "A team of renewable-energy engineers overlooking a combined solar and wind site at golden hour",
+      "aspectRatio": "16:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-hero.jpg",
+      "prompt": {
+        "subject": "A small team of four diverse renewable-energy engineers in coral hi-vis vests standing on a ridge looking out over a site with solar panels and wind turbines",
+        "environment": "Golden-hour hillside overlooking a hybrid renewable installation, warm sky",
+        "composition": "Wide, team grouped right-of-center seen from slightly behind, sweeping view left for headline space",
+        "camera": {
+          "lens": "28mm",
+          "angle": "eye level",
+          "aperture": "f/5.6"
+        },
+        "lighting": "Warm golden-hour backlight, soft rim light on figures",
+        "colorPalette": "Golden warmth, teal sky, coral vests, blue panels",
+        "mood": "Purposeful, inspiring, united",
+        "style": "Cinematic photoreal commercial photography",
+        "details": "Believable team interaction, atmospheric haze, lens-natural warmth",
+        "aspectRatio": "16:9",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "about-story",
+      "page": "about",
+      "slot": "Our story image",
+      "alt": "Two founders reviewing site plans on a tablet at a solar installation",
+      "aspectRatio": "3:2",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-story.jpg",
+      "prompt": {
+        "subject": "Two company founders — one in smart-casual blazer, one in hi-vis — reviewing site plans on a tablet together at a solar installation",
+        "environment": "Active solar farm in soft daylight, panels behind",
+        "composition": "Horizontal, two figures left-of-center, panels receding right",
+        "camera": {
+          "lens": "50mm",
+          "angle": "eye level",
+          "aperture": "f/2.8"
+        },
+        "lighting": "Soft overcast daylight",
+        "colorPalette": "Blue panels, neutral workwear, coral accent",
+        "mood": "Founders, hands-on, credible",
+        "style": "Photoreal editorial photography, natural skin texture",
+        "details": "Genuine collaborative gesture",
+        "aspectRatio": "3:2",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "about-mission",
+      "page": "about",
+      "slot": "Mission — residential rooftop install",
+      "alt": "A technician installing solar panels on a residential rooftop on a sunny day",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-mission.jpg",
+      "prompt": {
+        "subject": "A technician in coral hi-vis and hard hat kneeling to install a solar panel on a sunny residential rooftop",
+        "environment": "Suburban rooftop, clear blue sky, neighbouring rooftops below",
+        "composition": "Vertical, technician lower-center, panels angling up to the right",
+        "camera": {
+          "lens": "35mm",
+          "angle": "slightly low",
+          "aperture": "f/4"
+        },
+        "lighting": "Bright clean sunlight, crisp shadows",
+        "colorPalette": "Blue panels, terracotta roof, blue sky, coral vest",
+        "mood": "Diligent, residential, trustworthy",
+        "style": "Photoreal commercial photography",
+        "details": "Realistic mounting hardware, safe believable posture",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "about-team-1",
+      "page": "about",
+      "slot": "Team headshot",
+      "alt": "Portrait of the company founder",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-team-1.jpg",
+      "prompt": {
+        "subject": "Professional but warm studio-style headshot of a 45-year-old woman, founder, blazer, confident calm expression",
+        "environment": "Soft neutral teal-grey studio backdrop",
+        "composition": "Square, head and shoulders, slight angle",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2.5"
+        },
+        "lighting": "Soft key light with gentle fill, clean catchlights",
+        "colorPalette": "Teal-grey backdrop, neutral wardrobe",
+        "mood": "Leadership, warmth, trust",
+        "style": "Photoreal corporate portrait, natural skin texture",
+        "details": "Authentic expression, flattering soft light",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "about-team-2",
+      "page": "about",
+      "slot": "Team headshot",
+      "alt": "Portrait of the head of engineering",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-team-2.jpg",
+      "prompt": {
+        "subject": "Studio-style headshot of a 38-year-old man, head of engineering, collared shirt, friendly assured expression",
+        "environment": "Soft neutral teal-grey studio backdrop",
+        "composition": "Square, head and shoulders, slight angle",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2.5"
+        },
+        "lighting": "Soft key with gentle fill",
+        "colorPalette": "Teal-grey backdrop, neutral wardrobe",
+        "mood": "Technical, dependable, approachable",
+        "style": "Photoreal corporate portrait, natural skin texture",
+        "details": "Authentic expression, clean catchlights",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "about-team-3",
+      "page": "about",
+      "slot": "Team headshot",
+      "alt": "Portrait of the operations lead",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-team-3.jpg",
+      "prompt": {
+        "subject": "Studio-style headshot of a 33-year-old person of color, operations lead, smart-casual, bright genuine smile",
+        "environment": "Soft neutral teal-grey studio backdrop",
+        "composition": "Square, head and shoulders, slight angle",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2.5"
+        },
+        "lighting": "Soft key with gentle fill",
+        "colorPalette": "Teal-grey backdrop, neutral wardrobe",
+        "mood": "Organised, energetic, warm",
+        "style": "Photoreal corporate portrait, natural skin texture",
+        "details": "Authentic expression, clean catchlights",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "about-team-4",
+      "page": "about",
+      "slot": "Team headshot",
+      "alt": "Portrait of the customer care lead",
+      "aspectRatio": "1:1",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-team-4.jpg",
+      "prompt": {
+        "subject": "Studio-style headshot of a 29-year-old woman, customer care lead, warm welcoming smile, casual blouse",
+        "environment": "Soft neutral teal-grey studio backdrop",
+        "composition": "Square, head and shoulders, slight angle",
+        "camera": {
+          "lens": "85mm",
+          "angle": "eye level",
+          "aperture": "f/2.5"
+        },
+        "lighting": "Soft key with gentle fill",
+        "colorPalette": "Teal-grey backdrop, neutral wardrobe",
+        "mood": "Caring, friendly, reassuring",
+        "style": "Photoreal corporate portrait, natural skin texture",
+        "details": "Authentic expression, clean catchlights",
+        "aspectRatio": "1:1",
+        "negativePrompt": "no text, no watermark, no logos, no distorted features"
+      }
+    },
+    {
+      "id": "about-cta",
+      "page": "about",
+      "slot": "About CTA band",
+      "alt": "Silhouetted wind turbines against a vivid sunset sky",
+      "aspectRatio": "21:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "about-cta.jpg",
+      "prompt": {
+        "subject": "A row of wind turbines silhouetted against a vivid coral-and-gold sunset sky",
+        "environment": "Open landscape at dusk, warm gradient sky, low horizon",
+        "composition": "Ultra-wide banner, turbines along the lower third, expansive glowing sky for overlay text",
+        "camera": {
+          "lens": "70mm",
+          "angle": "eye level",
+          "aperture": "f/8"
+        },
+        "lighting": "Backlit golden-coral sunset, deep silhouettes",
+        "colorPalette": "Coral, amber, deep teal-navy sky",
+        "mood": "Emotive, aspirational, calm close",
+        "style": "Cinematic photoreal landscape photography",
+        "details": "Smooth sky gradient, crisp turbine silhouettes",
+        "aspectRatio": "21:9",
+        "negativePrompt": "no text, no watermark, no logos, no oversaturation"
+      }
+    },
+    {
+      "id": "services-hero",
+      "page": "services",
+      "slot": "Services hero background",
+      "alt": "A crew installing solar panels on a large rooftop with city in the distance",
+      "aspectRatio": "16:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "services-hero.jpg",
+      "prompt": {
+        "subject": "A crew of two installers in coral hi-vis fitting solar panels on a large flat commercial rooftop, a hazy city skyline in the distance",
+        "environment": "Elevated rooftop install on a clear day, ample sky",
+        "composition": "Wide, crew lower-right, panel rows leading from foreground, open sky upper-left for headline",
+        "camera": {
+          "lens": "24mm",
+          "angle": "eye level",
+          "aperture": "f/7.1"
+        },
+        "lighting": "Bright clean daylight",
+        "colorPalette": "Blue panels, soft city haze, teal sky, coral vests",
+        "mood": "Capable, scaled, professional",
+        "style": "Cinematic photoreal commercial photography",
+        "details": "Realistic mounting rails, believable rooftop perspective",
+        "aspectRatio": "16:9",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "service-residential",
+      "page": "services",
+      "slot": "Service card — Residential Solar",
+      "alt": "Solar panels on a modern suburban home roof in bright sunlight",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-residential.jpg",
+      "prompt": {
+        "subject": "A modern single-family suburban house with a clean array of black solar panels on its roof",
+        "environment": "Leafy suburban street, blue sky, tidy garden",
+        "composition": "Horizontal, house centered, roof and panels prominent",
+        "camera": {
+          "lens": "35mm",
+          "angle": "slightly low from street",
+          "aperture": "f/8"
+        },
+        "lighting": "Bright sunny daylight",
+        "colorPalette": "Black panels, warm house tones, blue sky, green garden",
+        "mood": "Aspirational, homely, clean",
+        "style": "Photoreal architectural photography",
+        "details": "Crisp panel rows, realistic residential detail",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "service-commercial",
+      "page": "services",
+      "slot": "Service card — Commercial Solar",
+      "alt": "A large warehouse rooftop covered in solar panels seen from above",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-commercial.jpg",
+      "prompt": {
+        "subject": "A vast commercial warehouse rooftop fully covered with rows of solar panels, seen from an elevated drone angle",
+        "environment": "Industrial park under clear sky",
+        "composition": "Horizontal aerial, strong parallel rows receding to a vanishing point",
+        "camera": {
+          "lens": "24mm",
+          "angle": "high aerial 45 degrees",
+          "aperture": "f/9"
+        },
+        "lighting": "Clean midday light, soft reflections",
+        "colorPalette": "Deep blue panels, grey roof, teal sky",
+        "mood": "Industrial scale, efficient, impressive",
+        "style": "Photoreal aerial commercial photography",
+        "details": "Realistic panel repetition, believable scale",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "service-wind",
+      "page": "services",
+      "slot": "Service card — Wind Energy",
+      "alt": "Onshore wind turbines in a green field under a blue sky",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-wind.jpg",
+      "prompt": {
+        "subject": "Two or three white onshore wind turbines standing in a green field",
+        "environment": "Rolling green farmland, scattered clouds, blue sky",
+        "composition": "Horizontal, turbines across the frame, low horizon",
+        "camera": {
+          "lens": "50mm",
+          "angle": "low",
+          "aperture": "f/8"
+        },
+        "lighting": "Bright daylight with soft clouds",
+        "colorPalette": "Green field, white turbines, blue sky",
+        "mood": "Fresh, productive, clean",
+        "style": "Photoreal landscape photography",
+        "details": "Soft blade motion, believable scale",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos"
+      }
+    },
+    {
+      "id": "service-storage",
+      "page": "services",
+      "slot": "Service card — Battery Storage",
+      "alt": "A sleek home battery storage unit mounted on a garage wall",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-storage.jpg",
+      "prompt": {
+        "subject": "A sleek modern white home battery storage unit mounted on a clean garage wall, subtle status indicator glow",
+        "environment": "Tidy modern garage or utility room, soft ambient light",
+        "composition": "Horizontal, battery unit centered, minimal clean surroundings",
+        "camera": {
+          "lens": "35mm",
+          "angle": "eye level",
+          "aperture": "f/4"
+        },
+        "lighting": "Soft even interior light with a gentle teal glow accent",
+        "colorPalette": "White unit, neutral wall, teal indicator accent",
+        "mood": "Sleek, modern, reassuring",
+        "style": "Photoreal product-in-context photography",
+        "details": "Clean industrial design, realistic materials",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos, no visible brand"
+      }
+    },
+    {
+      "id": "service-ev",
+      "page": "services",
+      "slot": "Service card — EV Charging",
+      "alt": "An electric car charging in a driveway beside a solar-powered home",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-ev.jpg",
+      "prompt": {
+        "subject": "A modern electric car plugged into a wall-mounted home charger in a driveway, solar panels visible on the house roof above",
+        "environment": "Contemporary home driveway, late afternoon",
+        "composition": "Horizontal, car and charger right-of-center, roof panels in upper frame",
+        "camera": {
+          "lens": "35mm",
+          "angle": "eye level",
+          "aperture": "f/5.6"
+        },
+        "lighting": "Warm late-afternoon sun",
+        "colorPalette": "Neutral car, teal charger accent, warm light, blue panels",
+        "mood": "Modern lifestyle, integrated, clean",
+        "style": "Photoreal lifestyle photography",
+        "details": "Realistic charging cable, believable home setting",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos, no visible car brand"
+      }
+    },
+    {
+      "id": "service-maintenance",
+      "page": "services",
+      "slot": "Service card — Monitoring & Maintenance",
+      "alt": "A technician on a rooftop servicing solar panels with a tablet",
+      "aspectRatio": "4:3",
+      "width": 1920,
+      "height": 1920,
+      "filename": "service-maintenance.jpg",
+      "prompt": {
+        "subject": "A technician in coral hi-vis kneeling on a rooftop checking solar panels using a tablet diagnostic",
+        "environment": "Residential rooftop, blue sky, panels around",
+        "composition": "Horizontal, technician left, panels and sky right",
+        "camera": {
+          "lens": "35mm",
+          "angle": "eye level",
+          "aperture": "f/4"
+        },
+        "lighting": "Bright daylight",
+        "colorPalette": "Blue panels, coral vest, teal sky",
+        "mood": "Attentive, reliable, ongoing-care",
+        "style": "Photoreal commercial photography",
+        "details": "Realistic tablet diagnostic, safe posture",
+        "aspectRatio": "4:3",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "services-process",
+      "page": "services",
+      "slot": "Process / how-it-works band",
+      "alt": "Engineers planning with blueprints and a tablet on a renewable energy site",
+      "aspectRatio": "3:2",
+      "width": 1920,
+      "height": 1920,
+      "filename": "services-process.jpg",
+      "prompt": {
+        "subject": "Three engineers in hi-vis gathered around a tablet and rolled site blueprints on the bonnet of a work vehicle at a renewable site",
+        "environment": "On-site with solar panels and a turbine soft in the background",
+        "composition": "Horizontal, group centered, planning gesture toward blueprints",
+        "camera": {
+          "lens": "35mm",
+          "angle": "eye level",
+          "aperture": "f/3.5"
+        },
+        "lighting": "Soft bright daylight",
+        "colorPalette": "Blue panels, coral vests, neutral blueprint, teal sky",
+        "mood": "Methodical, collaborative, expert",
+        "style": "Photoreal editorial photography",
+        "details": "Genuine planning interaction, realistic documents",
+        "aspectRatio": "3:2",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "contact-side",
+      "page": "contact",
+      "slot": "Contact page side image",
+      "alt": "A friendly energy consultant smiling, ready to help",
+      "aspectRatio": "4:5",
+      "width": 1920,
+      "height": 1920,
+      "filename": "contact-side.jpg",
+      "prompt": {
+        "subject": "A friendly energy consultant in smart-casual attire with a subtle coral lanyard, warm welcoming smile, holding a tablet",
+        "environment": "Bright modern office with soft-focus greenery and a window behind",
+        "composition": "Vertical, subject right-of-center, airy negative space",
+        "camera": {
+          "lens": "50mm",
+          "angle": "eye level",
+          "aperture": "f/2 shallow depth of field"
+        },
+        "lighting": "Soft natural window light",
+        "colorPalette": "Warm neutrals, teal and green background hints, coral accent",
+        "mood": "Welcoming, helpful, human",
+        "style": "Photoreal portrait photography, natural skin texture",
+        "details": "Genuine warm expression, clean catchlights",
+        "aspectRatio": "4:5",
+        "negativePrompt": "no text, no watermark, no logos, no distorted hands"
+      }
+    },
+    {
+      "id": "og-image",
+      "page": "shared",
+      "slot": "Social share / Open Graph image",
+      "alt": "Solivara renewable energy — coastal wind turbine and solar panels",
+      "aspectRatio": "16:9",
+      "width": 1920,
+      "height": 1920,
+      "filename": "og-image.jpg",
+      "prompt": {
+        "subject": "A clean cinematic composition of a coastal wind turbine on the right and a sweep of solar panels on the left, with open sky in the center",
+        "environment": "Bright coastal renewable scene, ocean horizon",
+        "composition": "Wide social-card framing, balanced elements with central clean sky for a logo overlay",
+        "camera": {
+          "lens": "28mm",
+          "angle": "eye level",
+          "aperture": "f/8"
+        },
+        "lighting": "Bright optimistic daylight",
+        "colorPalette": "Ocean teal, blue panels, white turbine, cream sky, coral accent",
+        "mood": "Premium, clean, optimistic brand image",
+        "style": "Cinematic photoreal commercial photography",
+        "details": "Balanced, uncluttered, brand-forward",
+        "aspectRatio": "16:9",
+        "negativePrompt": "no text, no watermark, no logos, no clutter"
+      }
+    }
+  ]
+}
